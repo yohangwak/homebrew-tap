@@ -1,6 +1,6 @@
 cask "slash-command" do
-  version "1.0.5"
-  sha256 "353d0dc8cba01be12da1d4b201ad648ef96464c4e54f814b8e1a15e07c2b47ca"
+  version "1.0.6"
+  sha256 "fb38c9377336c092a6cd2ee0a376924e1648abb8993fe093084fa6e638c6a54c"
 
   url "https://github.com/yohangwak/slash-command/releases/download/v#{version}/Slash-Command.zip"
   name "Slash Command"
